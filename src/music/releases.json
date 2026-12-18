@@ -1,0 +1,165 @@
+[
+  {
+    "title": "Pacific Drive",
+    "artist": "Coastline",
+    "genre": "Electronic",
+    "tracks": [
+      {
+        "id": 1,
+        "name": "Pacific Drive",
+        "duration": 53
+      },
+      {
+        "id": 2,
+        "name": "Cabrillo Highway",
+        "duration": 46
+      },
+      {
+        "id": 3,
+        "name": "Low Tide",
+        "duration": 59
+      },
+      {
+        "id": 4,
+        "name": "The Last Exit",
+        "duration": 49
+      }
+    ]
+  },
+  {
+    "title": "Overtone",
+    "artist": "Vector Club",
+    "genre": "Electronic",
+    "tracks": [
+      {
+        "id": 5,
+        "name": "Glass Arcade",
+        "duration": 42
+      },
+      {
+        "id": 6,
+        "name": "Kilohertz",
+        "duration": 44
+      }
+    ]
+  },
+  {
+    "title": "Daylight",
+    "artist": "Leah June",
+    "genre": "Pop",
+    "tracks": [
+      {
+        "id": 7,
+        "name": "Golden Hour",
+        "duration": 49
+      },
+      {
+        "id": 8,
+        "name": "Apricot Sky",
+        "duration": 52
+      }
+    ]
+  },
+  {
+    "title": "North",
+    "artist": "Soren Vale",
+    "genre": "Ambient",
+    "tracks": [
+      {
+        "id": 9,
+        "name": "First Snow",
+        "duration": 72
+      },
+      {
+        "id": 10,
+        "name": "Alpine Lake",
+        "duration": 65
+      }
+    ]
+  },
+  {
+    "title": "Bloom",
+    "artist": "Petal Park",
+    "genre": "Indie",
+    "tracks": [
+      {
+        "id": 11,
+        "name": "Peonies",
+        "duration": 58
+      },
+      {
+        "id": 12,
+        "name": "In the Garden",
+        "duration": 51
+      }
+    ]
+  },
+  {
+    "title": "After Hours",
+    "artist": "Night Service",
+    "genre": "Electronic",
+    "tracks": [
+      {
+        "id": 13,
+        "name": "Neon Crossing",
+        "duration": 45
+      },
+      {
+        "id": 14,
+        "name": "Last Train",
+        "duration": 43
+      }
+    ]
+  },
+  {
+    "title": "Marigold",
+    "artist": "Ellis Trio",
+    "genre": "Jazz",
+    "tracks": [
+      {
+        "id": 15,
+        "name": "Marigold",
+        "duration": 54
+      },
+      {
+        "id": 16,
+        "name": "Half Past Two",
+        "duration": 48
+      }
+    ]
+  },
+  {
+    "title": "Drift",
+    "artist": "Isla Sound",
+    "genre": "Ambient",
+    "tracks": [
+      {
+        "id": 17,
+        "name": "Saltwater",
+        "duration": 70
+      },
+      {
+        "id": 18,
+        "name": "Blue Current",
+        "duration": 62
+      }
+    ]
+  },
+  {
+    "title": "Stereo",
+    "artist": "Cable TV",
+    "genre": "Indie",
+    "tracks": [
+      {
+        "id": 19,
+        "name": "Satellite",
+        "duration": 39
+      },
+      {
+        "id": 20,
+        "name": "High Wire",
+        "duration": 41
+      }
+    ]
+  }
+]

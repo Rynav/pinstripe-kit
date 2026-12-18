@@ -1,0 +1,372 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "pinstripe-kit",
+  "homepage": "https://github.com/Rynav/pinstripe-kit",
+  "items": [
+    {
+      "name": "button",
+      "title": "Button",
+      "type": "registry:ui",
+      "description": "Pinstripe Kit Button for React and Tailwind CSS.",
+      "dependencies": [
+        "class-variance-authority",
+        "radix-ui"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/pinstripe-button.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "input",
+      "title": "Input",
+      "type": "registry:ui",
+      "description": "Pinstripe Kit Input for React and Tailwind CSS.",
+      "files": [
+        {
+          "path": "src/components/ui/pinstripe-input.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "search-field",
+      "title": "Search Field",
+      "type": "registry:ui",
+      "description": "Pinstripe Kit Search Field for React and Tailwind CSS.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/pinstripe-search-field.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe-input.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "checkbox",
+      "title": "Checkbox",
+      "type": "registry:ui",
+      "description": "Pinstripe Kit Checkbox for React and Tailwind CSS.",
+      "dependencies": [
+        "radix-ui",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/pinstripe-checkbox.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "radio-group",
+      "title": "Radio Group",
+      "type": "registry:ui",
+      "description": "Pinstripe Kit Radio Group for React and Tailwind CSS.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/pinstripe-radio-group.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "switch",
+      "title": "Switch",
+      "type": "registry:ui",
+      "description": "Pinstripe Kit Switch for React and Tailwind CSS.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/pinstripe-switch.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "select",
+      "title": "Select",
+      "type": "registry:ui",
+      "description": "Pinstripe Kit Select for React and Tailwind CSS.",
+      "dependencies": [
+        "radix-ui",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/pinstripe-select.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "slider",
+      "title": "Slider",
+      "type": "registry:ui",
+      "description": "Pinstripe Kit Slider for React and Tailwind CSS.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/pinstripe-slider.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "progress",
+      "title": "Progress",
+      "type": "registry:ui",
+      "description": "Pinstripe Kit Progress for React and Tailwind CSS.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/pinstripe-progress.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "title": "Tabs",
+      "type": "registry:ui",
+      "description": "Pinstripe Kit Tabs for React and Tailwind CSS.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/pinstripe-tabs.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toggle-group",
+      "title": "Toggle Group",
+      "type": "registry:ui",
+      "description": "Pinstripe Kit Toggle Group for React and Tailwind CSS.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/pinstripe-toggle-group.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "card",
+      "title": "Card",
+      "type": "registry:ui",
+      "description": "Pinstripe Kit Card for React and Tailwind CSS.",
+      "files": [
+        {
+          "path": "src/components/ui/pinstripe-card.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dialog",
+      "title": "Dialog",
+      "type": "registry:ui",
+      "description": "Pinstripe Kit Dialog for React and Tailwind CSS.",
+      "dependencies": [
+        "radix-ui",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/pinstripe-dialog.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "site-nav",
+      "title": "Site Nav",
+      "type": "registry:ui",
+      "description": "Pinstripe Kit Site Nav for React and Tailwind CSS.",
+      "files": [
+        {
+          "path": "src/components/ui/pinstripe-site-nav.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "news-bar",
+      "title": "News Bar",
+      "type": "registry:ui",
+      "description": "Pinstripe Kit News Bar for React and Tailwind CSS.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/pinstripe-news-bar.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "all",
+      "title": "Pinstripe Kit",
+      "type": "registry:ui",
+      "description": "All 15 Pinstripe Kit components and their shared Aqua theme.",
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react",
+        "radix-ui"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/pinstripe.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe-button.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe-input.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe-search-field.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe-checkbox.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe-radio-group.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe-switch.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe-select.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe-slider.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe-progress.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe-tabs.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe-toggle-group.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe-card.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe-dialog.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe-site-nav.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe-news-bar.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/components/ui/pinstripe.css",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ]
+}
