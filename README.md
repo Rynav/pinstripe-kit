@@ -1,5 +1,8 @@
 # Pinstripe Kit
 
+> [!WARNING]
+> **This is straight-up AI slop.** AI generated this project, and no human has reviewed any of the code. Read the source and test it in your own app before using it in production.
+
 15 React components inspired by [Apple’s early 2000s websites](PLAN.md). Glossy blue buttons, silver tabs, recessed search fields, pinstriped panels and a working Hot News bar.
 
 [Install](#install) · [Component list](#components) · [Try Aqua Music](#run-the-demos) · [MIT license](LICENSE)
@@ -82,6 +85,8 @@ npm run dev
 The demo images and recordings stay in the catalog. Installing a component only fetches the files listed in its registry item.
 
 ## Contributing
+
+Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), for example `fix(slider): restore keyboard focus`. Coding agents should read [AGENTS.md](AGENTS.md) before making changes.
 
 Edit the [components](src/components/ui) and [registry](registry.json) together. Run `npm run registry` to refresh local JSON endpoints under `public/r/`. The GitHub registry reads the root manifest directly.
 

@@ -233,6 +233,15 @@ footer a + a {
   max-width: 780px;
   margin: auto;
 }
+.review-warning {
+  margin-top: 12px;
+  padding: 10px 13px;
+  border: 1px solid #c6a557;
+  border-radius: 6px;
+  background: linear-gradient(#fffcef, #fff2c7);
+  color: #503800;
+  line-height: 1.5;
+}
 .docs h2 {
   margin-top: 30px;
   font-size: 21px;

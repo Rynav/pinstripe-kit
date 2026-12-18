@@ -209,6 +209,15 @@ function CopyCode({ code, label = "Copy" }: { code: string; label?: string }) {
   )
 }
 
+function ReviewWarning() {
+  return (
+    <aside className="review-warning" aria-label="Code review warning">
+      <strong>This is straight-up AI slop.</strong> No human has reviewed any of the code.
+      Read and test it before using it in production.
+    </aside>
+  )
+}
+
 function CodeDialog({ items, close }: { items: Demo[]; close: () => void }) {
   return (
     <Dialog
@@ -230,6 +239,7 @@ function CodeDialog({ items, close }: { items: Demo[]; close: () => void }) {
               </a>
               .
             </DialogDescription>
+            <ReviewWarning />
             <Tabs defaultValue={items[0][0]}>
               {items.length > 1 && (
                 <TabsList aria-label="Code samples">
@@ -330,6 +340,7 @@ function Docs() {
       <Introduction title="Documentation">
         Install the collection and customize your first Aqua control.
       </Introduction>
+      <ReviewWarning />
       <h2>1. Prepare your project</h2>
       <p>
         Start with a React 19 project using Tailwind CSS 4. If you haven’t configured shadcn/ui yet,
